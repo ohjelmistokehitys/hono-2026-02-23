@@ -1,0 +1,16 @@
+{
+  "name": "hono-2026-02-23",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@ohjelmistokehitys/calendar-converter": "^1.0.2",
+    "hono": "^4.12.1"
+  },
+  "devDependencies": {
+    "wrangler": "^4.4.0"
+  }
+}
