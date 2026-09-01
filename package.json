@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@ohjelmistokehitys/calendar-converter": "^1.0.2",
-    "hono": "^4.12.1"
+    "hono": "^4.12.34"
   },
   "devDependencies": {
     "wrangler": "^4.4.0"
